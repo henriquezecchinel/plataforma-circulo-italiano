@@ -1,0 +1,5 @@
+/node_modules/
+/dist/
+/.angular/
+/.qa/
+/out-tsc/

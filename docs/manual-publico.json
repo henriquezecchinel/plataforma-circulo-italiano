@@ -1,0 +1,49 @@
+{
+  "title": "Plataforma Círculo Italiano — guia público de uso",
+  "sections": [
+    {
+      "title": "1. Acesso à plataforma",
+      "paragraphs": [
+        "Abra o endereço configurado para a plataforma. Para entrar na área de gestão, use uma conta autorizada criada pelo responsável pela instalação. Ao terminar, selecione Sair.",
+        "A consulta de campanhas publicadas é aberta. A área de gestão exige usuário e senha."
+      ]
+    },
+    {
+      "title": "2. Painel, estoque e histórico",
+      "paragraphs": [
+        "Visão geral reúne indicadores e registros recentes. Itens com saldo conta tipos de materiais disponíveis, não soma kg, litros e unidades. Estoque e histórico consulta os saldos atuais e os movimentos permanentes. Filtros de período, item, categoria ou tipo apenas selecionam registros: não alteram o saldo.",
+        "Cadastrar item exige nome, categoria e unidade e começa com saldo zero. Zero significa Sem saldo; não exclui cadastro nem histórico. Não há edição/exclusão de item pela interface."
+      ]
+    },
+    {
+      "title": "3. Entrada e saída de materiais",
+      "paragraphs": [
+        "Em Doações e destinações, escolha entrada ou saída, selecione o item e confira sua unidade. Informe quantidade positiva com até três casas decimais e data correta. Não há conversão automática de unidades. Identificação do doador é opcional na entrada; saída exige finalidade ou campanha publicada válida.",
+        "Revise antes de registrar. A conta conectada determina o responsável. Confira confirmação, histórico e saldo. Saída acima do saldo é recusada, sem saldo negativo. Movimentações não aceitam edição ou exclusão; erros exigem conferência e eventual correção legítima documentada, preservando o original."
+      ]
+    },
+    {
+      "title": "4. Voluntários e contas de acesso",
+      "paragraphs": [
+        "Em Voluntários, pesquise, cadastre ou edite os campos necessários. Nome é obrigatório; contato e disponibilidade são opcionais. Inativar ou reativar exige confirmação e preserva o cadastro.",
+        "Voluntário não é conta de acesso e não recebe senha automaticamente. Não registre CPF, endereço, informações de saúde ou contatos desnecessários. A API pública não exibe os cadastros internos."
+      ]
+    },
+    {
+      "title": "5. Campanhas e consulta pública",
+      "paragraphs": [
+        "Criar uma campanha salva rascunho. Preencha título, descrição, período, itens necessários e ao menos local ou contato institucional. Revise antes de confirmar publicação. Apenas publicadas aparecem na página pública, sem login.",
+        "Encerrar retira a divulgação e preserva os registros. Encerradas não reabrem nem aceitam edição. As datas não publicam ou encerram automaticamente. Use um contato institucional que possa ser divulgado.",
+        "A plataforma não processa pagamentos, vende ingressos ou envia e-mails."
+      ]
+    },
+    {
+      "title": "6. Segurança, continuidade e ajuda",
+      "paragraphs": [
+        "Não compartilhe senhas, cookies, banco ou chaves TLS. Use TLS para acesso não local e siga as orientações do responsável. Se a conexão falhar ao salvar, consulte o histórico antes de repetir e evite duplicações.",
+        "Há cópias locais programadas enquanto o processo está ativo, não backup contínuo de toda alteração. O responsável precisa monitorar retenção, integridade e recuperação. Restaurar exige destino novo; não substituir bancos por conta própria.",
+        "Guia de uso e Como participar oferecem Abrir manual em PDF. O arquivo pode ser salvo para leitura offline, mas o aplicativo depende de rede e serviço ativo. Este guia público não contém os dados da instalação operacional."
+      ]
+    }
+  ]
+}
